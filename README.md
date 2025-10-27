@@ -63,12 +63,6 @@ Coming up: full **JavaScript integration** for a working music player, interacti
 
 ---
 
-## 🧑‍💻 Author
-
-Made with ❤️ by **[Gowtham]**   
-📸 [Instagram](https://instagram.com/gowthmrdyy/)  
-💼 [LinkedIn](https://linkedin.com/in/gowthamrdyy)
-
 ---
 
 ## 📄 License
@@ -76,8 +70,5 @@ Made with ❤️ by **[Gowtham]**
 This project is for **educational and portfolio use only**.  
 Spotify™ and all related trademarks are owned by **Spotify**.
 
----
-
->“Music gives a soul to the universe, wings to the mind, flight to the imagination.” – Gowtham sree charan Reddy.
 
 
